@@ -1,3 +1,23 @@
+##### Table of Contents 
+[Resolve No ImageIO error](#How-to-resolve-the-No-ImageIO-error-)  
+[DEM import freeze Blender](#im-trying-to-import-a-dem-file-but-blender-become-completely-freezing-what-happened-)  
+[Very small resulting mesh](#why-after-the-import-of-my-data-the-resulting-mesh-is-extremely-small-on-x-and-y-axis-but-seems-correct-on-z-axis-)
+[Wrong basemap measurements](#why-my-measurements-on-basemaps-reference-seems-wrong-)  
+
+[Headers](#im-trying-to-import-a-dem-file-but-blender-become-completely-freezing-what-happened-)  
+
+
+# **How to resolve the No ImageIO error ?**
+
+When the addon is enabled for the first time, it try to download an extra library named freeimage and required by the ImageIO module. If the download fails then the basemap function will be not be usable and will raise the 'No ImageIO' error. There are many reasons that can cause the download failure like a broken down connection due to the use of a proxy or a firewall, or if there is no internet.
+
+In this case, it's possible to install manually the library needed by ImageIO. The required files are available here : https://github.com/imageio/imageio-binaries/tree/master/freeimage
+
+Just download the right version for your system and paste it into :
+_**your_addons_folder/BlenderGIS/core/lib/imageio/resources/freeimage/**_
+
+(the freeimage subfolder must be created if needed)
+
 # **I'm trying to import a DEM file but Blender become completely freezing, what happened ?**
 
 DEM dataset can be extremely huge covering thousand of kilometers with a very high resolution, while on the other hand Blender is not designed to handle this kind of large dataset. Futhermore, geographic data can be in various formats, projections or extents, and most of the time to get a smooth import in blender you'll need to perform some preprocessing tasks.
