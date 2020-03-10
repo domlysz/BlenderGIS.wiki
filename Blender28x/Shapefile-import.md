@@ -29,7 +29,7 @@ Importing all features into one unique mesh does not allows to handle attributes
 
 Features elevation can be setup from various sources
 
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/shp_import_elev_source.jpg)
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/shp_import_elev_sources.jpg)
 
 - Geometry : for 3d shapefile only, this option will use the z coordinates of each vertices
 - Field : peek up feature's elevation an attribute data fields
@@ -38,7 +38,7 @@ Features elevation can be setup from various sources
 
 An extrusion value can also be setup from a specified attribute field
 
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/shp_import_field.jpg)
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/shp_import_fields.jpg)
 
 ### Coordinate Reference System (CRS)
 
