@@ -30,6 +30,6 @@ Functionalities are available into a new dedicated GIS menu
   - [lonlat to sphere](https://github.com/domlysz/BlenderGIS/wiki/Make-an-earth-globe)
   - [Earth curvature correction](https://github.com/domlysz/BlenderGIS/wiki/Earth-curvature-correction)
 - Object
-  - [Drop to terrain](https://github.com/domlysz/BlenderGIS/wiki/Drop-objets-on-terrain)
+  - [Drop to terrain](https://github.com/domlysz/BlenderGIS/wiki/Drop-objects-on-terrain)
 - Nodes
   - [Terrain analysis](https://github.com/domlysz/BlenderGIS/wiki/Terrain-analysis)
