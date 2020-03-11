@@ -1,7 +1,7 @@
-- Preamble :
- - [Installation instructions](https://github.com/domlysz/BlenderGIS/wiki/Install-and-usage)
- - [Georeferencing management](https://github.com/domlysz/BlenderGIS/wiki/Install-and-usage)
- - [About 3D view size and clip distances](https://github.com/domlysz/BlenderGIS/wiki/Adjust-3D-view)
+- Preamble
+  - [Installation instructions](https://github.com/domlysz/BlenderGIS/wiki/Install-and-usage)
+  - [Georeferencing management](https://github.com/domlysz/BlenderGIS/wiki/Install-and-usage)
+  - [About 3D view size and clip distances](https://github.com/domlysz/BlenderGIS/wiki/Adjust-3D-view)
 - Web Geodata
   - [Basemaps](https://github.com/domlysz/BlenderGIS/wiki/Basemaps)
   - [Get OSM](https://github.com/domlysz/BlenderGIS/wiki/OSM-import)
