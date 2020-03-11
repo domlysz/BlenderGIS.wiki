@@ -18,7 +18,7 @@ Then open Blender User Preferences and use **Install from file** option to insta
 
 All tools are available in a new dedicated *GIS* menu.
 
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/bgis_menu.jpg)
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/bgis_menu_location.jpg)
 
 The geoscene manager panel is available from the 3d view properties panel.
 
