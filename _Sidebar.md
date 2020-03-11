@@ -1,6 +1,6 @@
 - Preamble
   - [Installation instructions](https://github.com/domlysz/BlenderGIS/wiki/Install-and-usage)
-  - [Georeferencing management](https://github.com/domlysz/BlenderGIS/wiki/Install-and-usage)
+  - [Georeferencing management](https://github.com/domlysz/BlenderGIS/wiki/Georeferencing-management)
   - [About 3D view size and clip distances](https://github.com/domlysz/BlenderGIS/wiki/Adjust-3D-view)
 - Web Geodata
   - [Basemaps](https://github.com/domlysz/BlenderGIS/wiki/Basemaps)
@@ -9,7 +9,6 @@
 - Import
   - [Shapefile](https://github.com/domlysz/BlenderGIS/wiki/Shapefile-import)
   - [Georaster](https://github.com/domlysz/BlenderGIS/wiki/Import-georef-raster)
-  - [Georaster DEM](https://github.com/domlysz/BlenderGIS/wiki/Import-DEM-grid)
   - [Georaster relief](https://github.com/domlysz/BlenderGIS/wiki/Import-DEM-grid)
   - [Open Street Map](https://github.com/domlysz/BlenderGIS/wiki/OSM-import)
 - Export
