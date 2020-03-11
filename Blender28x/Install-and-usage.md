@@ -12,7 +12,7 @@ Download source archive from github.
 
 Then open Blender User Preferences and use **Install from file** option to install the addon from downloaded zip. Don’t forget to enable the addon and save settings.
 
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/install_from_file.jpg)
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/install_from_file.jpg)
 
 **Usage**
 

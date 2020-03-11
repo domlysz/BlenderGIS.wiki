@@ -1,15 +1,10 @@
-Remember BlenderGIS is building with the mind of a 2 step workflow :
+A [Shapefile](http://en.wikipedia.org/wiki/Shapefile) is a popular geospatial vector data format for geographic information system software.
 
-1. Explore and manage your data in your favourite GIS software
-2. Try to import them in Blender
+This functionality can be used to import in Blender most of shapefile feature type including geometry with z value. However multipatch feature are not supported.
 
-Following this paradigm BlenderGIS always make the assumption you have a good knowledge on what you are trying to import, if it's not the case please go to step 1.
+Polygon features that contains hole are not supported because in Blender a polygon face cannot contains hole by design.
 
-You must also read carefully [how BlenderGIS handle georeferencing informations](https://github.com/domlysz/BlenderGIS/wiki/Gereferencing-management).
-
-*****
-
-This tool can import in Blender most of shapefile feature type including geometry with z value. However multipatch feature are not supported.
+**Import parameters documentation**
 
 ### Separate objects
 
