@@ -15,14 +15,9 @@ Starting working with geodata from scratch
 
 Press ok for start the map viewer, after few seconds the world map will be displayed
 
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/quick_start/4_world_map.jpg)
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/basemaps_world.jpg)
 
 Use your your mouse wheel to pan (`wheel click`) or zoom the map (`wheel scroll`). You can also zoom to a drawing region by pressing `B`, or search for a specific location to zoom to by pressing `G`. You can switch layer source by pressing `space bar` or access to several options by pressing `o`. Press `echap` key to exit map viewer navigation.
-
-Note : The map is displayed as background image in the 3d view. You can edit the background image setup in the properties panel of the 3d view.
-
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/quick_start/5_bkg_image.jpg)
-
 
 4) In the map viewer navigation mode, when the map location and zoom is correct, press `E` key to export the current map view to a new textured plane mesh
 
@@ -36,7 +31,7 @@ You can also zoom while pressing `CTRL` key to just zoom over the generated map 
 5) Next step consist of getting some relief from STRM data (global digital elevation model) using OpenTopograhy web service. With the plane mesh selected press *Get SRTM* button.
 
 
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/quick_start/10_get_srtm_button.jpg)
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/bgis_menu_srtm.jpg)
 
 After few seconds, the plane will be wrap according to relief data.
 
@@ -45,7 +40,7 @@ After few seconds, the plane will be wrap according to relief data.
 
 6) Now we'll gather some 3d buildings from Open Street Map data and place them on the ground mesh. Switch the 3d view to top orthographic view and move to the correct extent that cover the desired data, then press *Get OSM* button in *GIS* tool tab.
 
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/quick_start/7_get_osm_button.jpg)
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/bgis_menu_osm.jpg)
 
 An options dialog will appears :
 

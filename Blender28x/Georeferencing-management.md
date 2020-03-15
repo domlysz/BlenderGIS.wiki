@@ -2,6 +2,8 @@
 
 For storing georeferencing informations, BlenderGIS creates some custom properties in the scene:
 
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/geoscene_custom_props.jpg)
+
 - **Coordinate Reference System (CRS)** *also called Spatial Reference System (SRS)*
 
 A map is commonly built through a cartographic projection which transforms angular coordinates on earth's surface to planar coordinates and allows the representation of a territory that minimize distortions or preserves certain properties.
@@ -11,27 +13,17 @@ It's essential to know which CRS is in use to store and represent the geodata yo
 The Spatial Reference Identifier (SRID) is an unique value used to unambiguously identify a coordinate reference system. SRID is in the form AUTHORITY:CODE but most of the time authority is just EPSG because the large majority of commonly used CRS's are defined in the widely used EPSG database.
 
 
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/geoscene_sk_srid.jpg)
-
 - **Scene origin geolocation**
 
 Blender (and most 3d software) cannot handle objects well that are far away scene origin. Furthermore, Blender works with coordinates as single precision (float32). The single float value actually has about [7 significant digits of precision](http://en.wikipedia.org/wiki/Floating_point#Internal_representation). On the other hand, geographic data is stored across a projection system (generally in meters) that gives high coordinates values. Projected coordinates must be represented as double precision (float64).
 
 That's why it's necessary to create the mesh near to the scene origin. To avoid loss georeferencing accuracy, custom properties are used to keep track of scene origin coordinates.
 
-The most universal way to store the geolocation of a point is as angular coordinates : longitude and latitude.
-
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/geoscene_sk_lonlat.jpg)
-
-However, referring to longitude and latitude is not enough; we need to know the map's projection and how to convert from angular coordinates to the projected system (and vice versa), which involve reprojection capabilities through complex formulas and external software. That's why storing the scene origin coordinates directly in its map projection system can be a better choice.
-
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/geoscene_sk_xy.jpg)
+The most universal way to store the geolocation of a point is as angular coordinates : longitude and latitude. However, referring to longitude and latitude is not enough; we need to know the map's projection and how to convert from angular coordinates to the projected system (and vice versa), which involve reprojection capabilities through complex formulas and external software. That's why storing the scene origin coordinates directly in its map projection system can be a better choice.
 
 BlenderGIS manages in priority the CRS coordinates of the scene's origin and updates the corresponding longitude/latitude if it can to do the math. Keeping angular coordinates up to date is necessary to ensure compatibility with other addons which require storing scene origin as longitude latitude.
 
 - **Map scale denominator**
-
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/geoscene_sk_scale.jpg)
 
 This is an essential property if you want to build a map that covers a large territory while maintaining in Blender a reasonable scene area.
 
@@ -84,7 +76,7 @@ Furthermore, if the origin is only set as longitude/latitude the geoscene still 
 
 Through the manager, it's also possible to switch the scene CRS. When enabling this mode, the panel displays the list of predefined CRS's and an operator button to validate the change.
 
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/geoscene_set_crs.jpg)
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/geoscene_set_crs.jpg)
 
 When the CRS is updated, the addon also tries to update the origin coordinates to the new CRS space.
 **Be carefull, updating the CRS will not reproject the elements previously imported. Be aware of this risk when changing the CRS.**
