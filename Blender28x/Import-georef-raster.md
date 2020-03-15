@@ -20,7 +20,7 @@ The addon offers differents ways to import a raster image map
 
   ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/georaster_on_Mesh.jpg)
 
-  - **DEM as displacement texture** can be used to warp a mesh with the displace modifier. See the [dedicated wiki page](https://github.com/domlysz/BlenderGIS/wiki/Import-DEM-grid) for .
+  - **DEM as displacement texture** can be used to warp a mesh with the displace modifier. See the [dedicated wiki page](https://github.com/domlysz/BlenderGIS/wiki/Import-DEM-grid).
 
 
 **Material node setup**
