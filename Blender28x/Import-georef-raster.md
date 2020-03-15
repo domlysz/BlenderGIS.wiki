@@ -1,67 +1,33 @@
-This tool import common image format associated with a world file that georeference it or **geotiff** file that embed georeferencing informations directly in tiff tags.
+This tool import common image format associated with a [worldfile](https://github.com/domlysz/BlenderGIS/wiki/worldfile) that georeference it or **geotiff** file that embed georeferencing informations directly in tiff tags.
 
-You can import the raster as a plane mesh, as backgound image for orthographic view, as UV texture mapping on a mesh or [as DEM](https://github.com/domlysz/BlenderGIS/wiki/Import-DEM-grid) for warp a mesh with the displace modifier.
+**Usage :** start the operator, select a file and set import options
 
-**Worldfile**
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/bgis_menu_georaster.jpg)
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/georaster_import_dialog.jpg)
 
-A world file is a plain text file used to georeference raster map images. It describes the location, scale and rotation of the map.
 
-The world file extension can be *.wld or must be respect one of these conventions:
+The addon offers differents ways to import a raster image map
 
-Image extension     |   World file extension
---------------------|-----------------------------------
-tif                 |   tfw / tfwx / tifw
-jpg                 |   jgw / jgwx / jpgw
-bmp                 |   bpw / bpwx / bmpw
-png                 |   pgw / pgwx / pngw
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/georaster_import_modes.jpg)
 
-A worldfile has six-line with decimal numbers on each.
+  - **Basemap on new plane** mode creates a new plane mesh that match the geographic position of the raster. This mesh is then textured by UV mapping with the raster image.
 
-Line number  |   Parameter
--------------|-----------------------------------
-1            |   pixel size in the x-direction in map units/pixel
-2            |   rotation about y-axis
-3            |   rotation about x-axis
-4            |   pixel size in the y-direction in map units (always negative)
-5            |   x-coordinate of the center of the upper left pixel
-6            |   y-coordinate of the center of the upper left pixel
+  ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/georaster_on_plane.jpg)
 
-If the world file has rotation parameter you can still correctly import it on a plane or on a mesh but not as background.
+  - **Basemap as background image** adds the raster to the 3D view as empty image. It doesn't create any mesh. Nota : with this mode rotation parameter cannot be taken into account.
 
-**The addon offers different ways to import a raster image map**
+  - **Basemap on mesh** can be used to automatically UV map the raster on an existing mesh.
 
-**Import on a plane** creates a new plane mesh that match the geographic position of the raster. This mesh is then textured by UV mapping with the raster image.
+  ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/georaster_on_Mesh.jpg)
 
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_Mode_On_plane.jpeg)
-
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_On_plane_result.jpeg)
-
-**Import as background image** adds the raster to the 3D view as empty image. It doesn't create any mesh.
-
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_Mode_As_Background.jpeg)
-
-**Import on a mesh** can be used to automatically UV map the raster on an existing mesh.
-
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_Mode_On_Mesh.jpeg)
-
-Typical workflow consists to import a points cloud or contour lines shapefile
-
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/shp_import_DEM_points_cloud.jpg)
-
-Then create the terrain mesh by triangulation.
-
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/delaunay_DEM_points_cloud.jpg)
-
-And finally apply a map texture
-
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_On_Mesh_result.jpeg)
+  - **DEM as displacement texture** can be used to warp a mesh with the displace modifier. See the [dedicated wiki page](https://github.com/domlysz/BlenderGIS/wiki/Import-DEM-grid) for .
 
 
 **Material node setup**
 
 The raster is applied on mesh as a material texture. This material is setting via shader nodes for both Blender Internal and Cycles engine.
 
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_material_node_setup.jpg)
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/georaster_material_node_setup.jpg)
 
 **Troubles**
 

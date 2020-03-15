@@ -4,7 +4,7 @@ This functionality can be used to import in Blender most of shapefile feature ty
 
 Polygon features that contains hole are not supported because in Blender a polygon face cannot contains hole by design.
 
-**Import parameters documentation**
+## **Import parameters documentation**
 
 ### Separate objects
 
@@ -77,7 +77,7 @@ The scene CRS is the destination CRS so it leads all reprojection tasks. If the 
 Georeferencing informations of the scene will be automatically initialized according to the first shapefile import. But, it's possible to define the scene CRS before importing any shapefile and thus ensure reprojection of each subsequent imports. To do this use the [geoscene manager](https://github.com/domlysz/BlenderGIS/wiki/Gereferencing-management#Geoscene-addon) panel available in 3dview tool sheft.
 
 
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/geoscene_set_crs.jpg)
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/geoscene_set_crs.jpg)
 
 
 ### Troubles
