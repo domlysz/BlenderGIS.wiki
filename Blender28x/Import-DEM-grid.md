@@ -26,7 +26,7 @@ In this case the previous import will define the working area and will be used a
 
 There are several option available :
 
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_Mode_As_DEM.jpeg)
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/georaster_import_as_DEM_options.jpg)
 
 * *Apply on existing mesh* : check this option if you want using the DEM to warp an existing topographic map or aerial photo previously imported *as plane*.
 
@@ -35,6 +35,8 @@ There are several option available :
 * *Clip to working extent* : when trying to import on an existing plane, it's possible to clip the DEM according to the working extent define by the object that will be used to apply the DEM on.
 
 * *Subdivision* : Subdivision is needed because the displacer needs some vertices to work with. The script can subdivise the plane by adding a simple subsurf modifier or by cutting the plane according to the number of DEM pixel which overlay the mesh.
+
+* *Smooth relief* : with this option, the displacement values will be interpolate to smooth the result. It can be useful when the DEM raster have a low resolution, but the interpolation will alter a bit the true elevation value. This option is available in the displacement texture properties and so, can be modified at any time.
 
 * *Fill nodata values* : because nodata are usually represented by a very high or very low value, it will result huge side effect on the importing mesh. Fill nodata option help to avoid this issue and keep smooth results.
 
