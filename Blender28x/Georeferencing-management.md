@@ -1,4 +1,4 @@
-## Custom properties
+## Geoscene definition
 
 For storing georeferencing informations, BlenderGIS creates some custom properties in the scene:
 
@@ -36,18 +36,18 @@ BlenderGIS manages in priority the CRS coordinates of the scene's origin and upd
 This is an essential property if you want to build a map that covers a large territory while maintaining in Blender a reasonable scene area.
 
 
-## Geoscene addon
+## Geoscene management
 
-*Geoscene* is a special addon extensively used by other BlenderGIS addons and which offers useful functionality to deal with georeferencing information.
+The addon expose some functionalities to deal with georeferencing information of a scene:
 
 
 - **Predefined CRS's**
 
-The *Geoscene* addon offers the ability to define, save and manage a set of predefined Coordinate Reference Systems (CRS).
+It's possible to define, save and manage a set of predefined Coordinate Reference Systems (CRS).
 
 ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/geoscene_prefs.jpg)
 
-Adding a new predefined CRS is really easy, thanks to the http://epsg.io/ service it's possible to perform a simple keyword search.
+Adding a new predefined CRS is really easy, thanks to the http://epsg.io/ service it's possible to make a simple keyword search query.
 
 ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/geoscene_add_predef_crs.jpg)
 
@@ -59,9 +59,9 @@ The predefined CRS list is used each time we need to specify a projection system
 
 Predefining the most common projection systems used by your data will be subsequently very helpfull to quickly set an input CRS.
 
-- **Georef manager**
+- **Geoscene panel**
 
-This manager is accessible from the 3dview tool shelf.
+This panel is accessible from the 3dview tool shelf, and offers some tools to manage georeferencing data.
 
 ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/geoscene_panel2.jpg)
 
@@ -92,11 +92,7 @@ When the CRS is updated, the addon also tries to update the origin coordinates t
 - **Reprojection capabilities**
 
 
-The *geoscene* addon offers reprojection functionnalities used by other BlenderGIS addons.
-
 Transforming coordinates from one CRS to another is a complex task, especially given the wide variety of projection system available. Fortunately, [Proj4](https://en.wikipedia.org/wiki/PROJ.4) is a powerful open-source library that can be used to reproject coordinates between CRS's.
-
-However, BlenderGIS is built to be usuable as a dependency-free addon. It always tries to offer minimum functionality without any painful installation of extra Python modules.
 
 BlenderGIS can perform CRS transformations through different approaches depending on available modules and requested CRS's:
 - It provides some built-in Python functions to perfom usefull common transformation, but they support only few CRS transformation.
@@ -112,4 +108,4 @@ The *GeoScene* class is a simple Python interface to manage custom scene propert
 
 The georef manager panel is built as a reusuable layout that can be easily append to another addon layout.
 
-The *geoscene* addon also register a set of operators to perform common usefull tasks to manage georef informations.
+The addon also register a set of operators to perform common usefull tasks to manage georef informations.

@@ -1,4 +1,6 @@
-Select the georef object that represents your map and then just click on the button to get a new camera with the good parameters.
+This is a tool to create a new camera correctly setup for produce a map render. Georeferencing data (worldfile) are writing in text file accessible from the Blender text editor.
+
+Usage : Select the georef object that represents your map and then just click on the button to get a new camera with the good parameters.
 
 ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georender_tool_panel.jpg)
 

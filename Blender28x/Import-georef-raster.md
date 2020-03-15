@@ -1,5 +1,7 @@
 This tool import common image format associated with a world file that georeference it or **geotiff** file that embed georeferencing informations directly in tiff tags.
 
+You can import the raster as a plane mesh, as backgound image for orthographic view, as UV texture mapping on a mesh or [as DEM](https://github.com/domlysz/BlenderGIS/wiki/Import-DEM-grid) for warp a mesh with the displace modifier.
+
 **Worldfile**
 
 A world file is a plain text file used to georeference raster map images. It describes the location, scale and rotation of the map.

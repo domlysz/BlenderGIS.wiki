@@ -1,6 +1,6 @@
 A [Shapefile](http://en.wikipedia.org/wiki/Shapefile) is a popular geospatial vector data format for geographic information system software.
 
-This functionality can be used to import in Blender most of shapefile feature type including geometry with z value. However multipatch feature are not supported.
+This functionality can be used to import in Blender most of shapefile feature type including geometry with z value. However multipatch feature are not supported. Attributes data can be used to define Z elevation values or Z extrusion values.
 
 Polygon features that contains hole are not supported because in Blender a polygon face cannot contains hole by design.
 
