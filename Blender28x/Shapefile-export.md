@@ -1,6 +1,7 @@
 The shapefile exporter tool can be used to produce 3d shapefile from mesh data. The expected shape type (point, line polygon) must be defined by the user.
 
 Usage :
+
 ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/bgis_menu_shp_export.jpg)
 
 The operator will export the current selection or the specified collection of objects
