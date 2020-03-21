@@ -1,30 +1,21 @@
-The *As DEM* mode can be used to import a raster that define a Digital Elevation Model where each pixel values of the image represents a true elevation. This type of raster, also called grid, is usually composed of one band that can be coded into different bit depth depending on the data accuracy:
-
-Bit depth             |   Range of values that each pixel can contain
-----------------------|-----------------------------------
-1 bit                 |   0 to 1
-2 bit                 |   0 to 4
-4 bit                 |   0 to 16
-Unsigned 8 bit        |   0 to 255
-Signed 8 bit          |   -128 to 127
-Unsigned 16 bit       |   0 to 65536
-Signed 16 bit         |   -32768 to 32767
-Unsigned 32 bit       |   0 to 4294967295
-Signed 32 bit         |   -2147483648 to 2147483647
-Floating-point 32 bit |   -3.402823466e+38 to 3.402823466e+38
-
-For dealing with this kind of data in Blender, the addon will use them as **displacement texture**.
+The georaster importer can also be used to import a raster that define a Digital Elevation Model where each pixel values of the image represents a true elevation.
 
 **Usage**
 
-You can import directly a DEM as new mesh but you can also just use it to warp a texture map like topographic map or aerial photo previously imported with the *As plane* option.
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/bgis_menu_georaster.jpg)
+
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/georaster_import_modes_dem.jpg)
+
+For dealing with this kind of data in Blender, the addon will use them as **displacement texture**.
+
+You can import directly a DEM as new mesh but you can also just use it to warp a texture map like topographic map or aerial photo previously imported on a plane mesh.
 
 In this case the previous import will define the working area and will be used as reference for the DEM import. The dimensions of the reference plane and the extent of the DEM dataset don't need to be exactly the same. You can use, without worrying, a DEM larger or that just partially overlap the plane. The script will compute UV mapping according to the georeferencing data so in all cases overlay will be correct.
 
 ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_Mode_As_DEM_result.jpg)
 
 
-There are several option available :
+**Operator options :**
 
 ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/georaster_import_as_DEM_options.jpg)
 
@@ -89,7 +80,20 @@ With float32 raster the strength value is just equal to 1 because Blender will d
 `Strength = delta Z / (delta Z / (2^depth-1))`  
 **`Strength = 2^depth-1`**
 
-Note that signed 16 bits integer raster will always be cast to float to be usable as displacement texture in Blender. Indeed, with this data type positives value are coded from 0 to 32767 and negatives values are coded in reverse order from 65535 to 32768 corresponding to a range from -1 to -32768 so it's just impossible to correctly set a mid value when trying to use it as displacement texture.
+Bit depth             |   Range of values that each pixel can contain
+----------------------|-----------------------------------
+1 bit                 |   0 to 1
+2 bit                 |   0 to 4
+4 bit                 |   0 to 16
+Unsigned 8 bit        |   0 to 255
+Signed 8 bit          |   -128 to 127
+Unsigned 16 bit       |   0 to 65536
+Signed 16 bit         |   -32768 to 32767
+Unsigned 32 bit       |   0 to 4294967295
+Signed 32 bit         |   -2147483648 to 2147483647
+Floating-point 32 bit |   -3.402823466e+38 to 3.402823466e+38
+
+Note that signed 16 bits integer raster will always be casted to float to be usable as displacement texture in Blender. Indeed, with this data type positives value are coded from 0 to 32767 and negatives values are coded in reverse order from 65535 to 32768 corresponding to a range from -1 to -32768 so it's just impossible to correctly set a mid value when trying to use it as displacement texture.
 
 The script also sets some important parameters of the displacer texture:
 
