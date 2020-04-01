@@ -1,6 +1,6 @@
 The georaster importer can also be used to import a raster that define a Digital Elevation Model where each pixel values of the image represents a true elevation.
 
-**Usage**
+### **Usage**
 
 ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/bgis_menu_georaster.jpg)
 
@@ -15,7 +15,7 @@ In this case the previous import will define the working area and will be used a
 ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_Mode_As_DEM_result.jpg)
 
 
-**Operator options :**
+### **Operator options :**
 
 ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/georaster_import_as_DEM_options.jpg)
 
@@ -36,26 +36,7 @@ In this case the previous import will define the working area and will be used a
 * *Angular coords* : check this if the raster is in [decimal degrees](https://github.com/domlysz/BlenderGIS/wiki/Working-in-decimal-degrees)
 
 
-**Import with GDAL**
-
-[GDAL](http://gdal.org/) is a popular and powerful geospatial data processing library. If GDAL is correctly  [installed](https://github.com/domlysz/BlenderGIS/wiki/How-to-install-GDAL), then the addon will automatically use it for import the DEM.
-
-**GDAL is an optional dependency**, all the functionalities of BlenderGIS are available without it. It will be used only if possible and only for georaster import with the *As DEM* option. Importing a DEM with the help of GDAL gives exactly the same result than the standard mode but provides 2 main advantages:
-
-* **Process any GIS raster data format that Blender can't natively read**
-
-  If you need to deal with GIS specific raster format and process it with GDAL, think to disable the filter.
-
-  ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_DEM_GDAL_disable_filter.jpg)
-
-* **Clip large raster data source**
-
-  GDAL is building to be able of processing very large geospatial dataset that standard softwares like Blender cannot open without memory overflow. With the help of GDAL it's possible to just extract a subset of the raster according to the working extent and then import it to Blender.
-
-Also, fill nodata option will be significantly more efficient.
-
-
-**Displacement settings**
+### **Displacement settings**
 
 In the modifier stack you can check the displace settings
 
@@ -67,7 +48,7 @@ The DEM is used as texture for the displacer and to place this texture the mesh 
 
 ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_Mesh_UVmap.jpeg)
 
-*Strength calculation:*
+**Strength calculation:**
 
 The strength value defines the vertex displacement  
 `Displacement = (Texture value - Midlevel) × Strength`  
@@ -99,10 +80,29 @@ The script also sets some important parameters of the displacer texture:
 
 ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_Displacer_texture_Settings.jpeg)
 
-**Import Raw DEM**
+### **Import Raw DEM**
 
 This option allows to create a point cloud from a DEM. It do not use the DEM as displacement texture.
 Step option can help to reduce the number of resulting points.
 
 ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_Mode_Raw_DEM.jpg)
 ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_Mode_Raw_DEM_result.jpg)
+
+### **Import with GDAL**
+
+[GDAL](http://gdal.org/) is a popular and powerful geospatial data processing library. If GDAL is correctly  [installed](https://github.com/domlysz/BlenderGIS/wiki/How-to-install-GDAL), then the addon will automatically use it for import the DEM.
+
+**GDAL is an optional dependency**, all the functionalities of BlenderGIS are available without it. It will be used only if possible and only for georaster import with the *As DEM* option. Importing a DEM with the help of GDAL gives exactly the same result than the standard mode but provides 2 main advantages:
+
+* **Process any GIS raster data format that Blender can't natively read**
+
+  If you need to deal with GIS specific raster format and process it with GDAL, think to disable the filter.
+
+  ![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/georaster_DEM_GDAL_disable_filter.jpg)
+
+* **Clip large raster data source**
+
+  GDAL is building to be able of processing very large geospatial dataset that standard softwares like Blender cannot open without memory overflow. With the help of GDAL it's possible to just extract a subset of the raster according to the working extent and then import it to Blender.
+
+Also, fill nodata option will be significantly more efficient.
+
