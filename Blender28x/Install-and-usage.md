@@ -2,9 +2,9 @@
 
 This addon require at least Blender v2.80 to work correctly (old code for Blender 2.79 is still available in the dedicated branch). It also optionally rely on [GDAL](https://github.com/domlysz/BlenderGIS/wiki/How-to-install-GDAL) for advanced features.
 
-Download source archive from github.
+Download source archive from latest release.
 
-![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender27x/images/install_git_download.jpg)
+![](https://raw.githubusercontent.com/wiki/domlysz/blenderGIS/Blender28x/images/install_git_download.jpg)
 
 Then open Blender User Preferences (under edit menu) and use the **Install...** button to install the addon from the downloaded zip. Don’t forget to enable the addon and save preferences settings.
 
